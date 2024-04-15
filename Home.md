@@ -7,6 +7,6 @@ Please maintain your work in a separate branch.
 
 # Exercises
 1. Clone this repository on your device.
-2. Perform and undo local changes
+2. Perform and undo local changes.
 3. Resolve a merge conflict.
 4. Bonus: Debugging.
